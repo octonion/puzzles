@@ -179,3 +179,5 @@ With these parameters, allowing some people to walk reduces the average total ti
 2. A. J. E. M. Janssen and J. S. H. van Leeuwaarden, "Back to the Roots of the M/D/s Queue and the Works of Erlang, Crommelin and Pollaczek," *Statistica Neerlandica* **62** (2008), 299–313. [doi:10.1111/j.1467-9574.2008.00395.x](https://doi.org/10.1111/j.1467-9574.2008.00395.x). Classical multiserver root methods for comparison.
 
 3. F. Chen, X. Wang, C. Guo, and M. Zukerman, "From Queueing Performance Evaluation to Policy Guidance: A New Modeling Framework for Escalator Systems," *Transportation Research Interdisciplinary Perspectives* **38** (2026), article 102073. [doi:10.1016/j.trip.2026.102073](https://doi.org/10.1016/j.trip.2026.102073). A related escalator policy model.
+
+The [October crossover proofs](research/2026-10/) derive the finite initial-crowd formula and the stationary cubic in the walking fraction, with exact checks.
